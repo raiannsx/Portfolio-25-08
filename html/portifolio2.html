@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="../css/portifolio.css">
+
+  <title>Portfolio</title>
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header>
+    <nav>
+      <div class="left">
+        <a href="/">Raian Nunes</a>
+      </div>
+
+      <div class="right">
+        <a href="https://github.com/raiannsx" target="_blank" aria-label="Github">
+          <i class="fa-brands fa-github" aria-hidden="true"></i>
+          <span>Github</span>
+        </a>
+        <a href="https://www.linkedin.com/in/raian-nunes-aa0059284/" target="_blank" aria-label="Linkedin">
+          <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+          <span>Linkedin</span>
+        </a>
+
+        <a href="https://www.instagram.com/raiandev04/" target="_blank" aria-label="instagram">
+          <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+          <span>instagram</span>
+        </a>
+
+        <a href="mailto:raian@example.com" aria-label="Enviar um e-mail para Raian Nunes">
+          <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+          <span>Email</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- SECTION 1: Hero -->
+    <section class="hero-section">
+      <div class="text">
+        <h2>Olá, eu sou o Raian 👋</h2>
+        <p>Um jovem estudante do curso de Análise e Desenvolvimento de Sistemas</p>
+
+        <div class="links">
+          <a href="#skills">
+            <i class="fa-solid fa-code"></i>
+            <span>Habilidades</span>
+          </a>
+          <a href="#contact">
+            <i class="fa-solid fa-envelope"></i>
+            <span>Contato</span>
+          </a>
+          <a href="#sobre-mim">
+            <i class="fa-solid fa-user"></i>
+            <span>Sobre Mim</span>
+          </a>
+          <a href="#projetos">
+            <i class="fa-solid fa-folder"></i>
+            <span>Projetos</span>
+          </a>
+        </div>
+      </div>
+      <div class="headshot">
+        <img src="f52f8096-175d-401c-9358-b2e42d8dfccf.jpeg" alt="Raian Nunes headshot">
+      </div>
+    </section>
+
+    <!-- SECTION 2: Skills -->
+    <section id="skills" class="skills-section">
+      <h2>Habilidades</h2>
+      <div class="text">
+        Estas são as linguagens com as quais adquiri conhecimento durante o meu curso de Análise e Desenvolvimento de Sistemas. Tive a
+        oportunidade de trabalhar com elas em diversos projetos práticos.
+      </div>
+
+      <div class="cells">
+        <div class="cell">
+          <img src="https://raw.githubusercontent.com/notunderctrl/portfolio-website/refs/heads/master/images/html-logo.webp"
+            alt="HTML logo">
+          <span>HTML</span>
+        </div>
+
+        <div class="cell">
+          <img src="https://raw.githubusercontent.com/notunderctrl/portfolio-website/refs/heads/master/images/css-logo.webp"
+            alt="CSS logo">
+          <span>CSS</span>
+        </div>
+
+        <div class="cell">
+          <img src="https://raw.githubusercontent.com/notunderctrl/portfolio-website/refs/heads/master/images/javascript-logo.webp"
+            alt="JavaScript logo">
+          <span>JavaScript</span>
+        </div>
+
+        <div class="cell">
+          <img src="https://cdn.worldvectorlogo.com/logos/java.svg"
+            alt="Node.js logo">
+          <span>java</span>
+        </div>
+        <div class="cell">
+          <img src="https://dri.es/files/images/blog/mysql.jpg"
+            alt="Node.js logo">
+          <span>My SQL</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: About Me -->
+    <section id="sobre-mim" class="about-section">
+      <h2>Sobre Mim</h2>
+      <div class="text">
+        Eu sou um desenvolvedor back-end júnior, atualmente cursando o 4° semestre do curso técnico de Análise e
+        Desenvolvimento de Sistemas. Estou em busca de desafios para crescer como profissional na área da tecnologia da informação.
+      </div>
+    </section>
+
+    <!-- SECTION 4: Contact -->
+    <section id="contact" class="contact-section">
+      <h2>Contato</h2>
+      <p>Se você quiser entrar em contato comigo, por favor, preencha o formulário abaixo ou me envie um e-mail diretamente!</p>
+
+      <!-- Contact Form -->
+      <form action="https://formspree.io/f/mvojnqkj" method="POST">
+        <label for="name">Nome:</label>
+        <input type="text" id="name" name="name" required placeholder="Seu nome">
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" required placeholder="Seu e-mail">
+
+        <label for="message">Mensagem:</label>
+        <textarea id="message" name="message" required placeholder="Sua mensagem"></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <!-- SECTION 5: Projetos -->
+    <section id="projetos" class="projeto-section">
+      <h2>Projetos</h2>
+      <p>Aqui estão alguns dos meus projetos e frameworks que desenvolvi pra fins academicos:</p>
+
+      <div class="projetos-container">
+        <div class="projeto-card">
+          <img src="Captura de tela 2025-03-10 142333.png" alt="Projeto 1">
+          <h3>Sistemas de um Restaurante</h3>
+          <p>Interface do Cardapio</p>
+        </div>
+
+        <div class="projeto-card">
+          <img src="Captura de tela 2025-03-10 212059.png" alt="Projeto 2">
+          <h3>Nome do Projeto 2</h3>
+          <p>Interface da confirmação do pedido</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Raian Nunes. Todos os direitos reservados.</p>
+  </footer>
+</body>
+<script src="../js/portifolio.js"></script>
+</html>
